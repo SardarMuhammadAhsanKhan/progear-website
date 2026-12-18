@@ -38,7 +38,7 @@ export default function ContactPage() {
       <Header />
 
       {/* Hero Section */}
-      <section className="bg-gradient-to-b from-black via-gray-900 to-black py-16 md:py-24">
+      <section className="page-enter bg-gradient-to-b from-black via-gray-900 to-black py-16 md:py-24">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
           <h1 className="text-4xl md:text-5xl font-black text-white mb-4 text-balance">
             Get in Touch with <span className="text-yellow-500">Progear</span>
@@ -60,9 +60,9 @@ export default function ContactPage() {
               </div>
               <h3 className="text-xl font-bold text-white mb-2">Phone</h3>
               <p className="text-white/70 mb-4">Call us during business hours</p>
-              <a href="tel:+1234567890" className="text-yellow-500 hover:text-yellow-400 font-semibold">
-                +1 (234) 567-890
-              </a>
+  <a href="tel:+14353281475" className="text-yellow-500 hover:text-yellow-400 font-semibold">
+    +1 (435) 328-1475
+  </a>
             </div>
 
             <div className="bg-gradient-to-b from-gray-900 to-black rounded-xl border border-yellow-600/20 p-8 hover:border-yellow-600/60 transition-all duration-300">
@@ -82,7 +82,7 @@ export default function ContactPage() {
               </div>
               <h3 className="text-xl font-bold text-white mb-2">Location</h3>
               <p className="text-white/70">Visit our headquarters</p>
-              <p className="text-yellow-500 font-semibold mt-2">123 Sports Ave, City, State 12345</p>
+              <p className="text-yellow-500 font-semibold mt-2">8206 Louisiana Blvd NE, Albuquerque, NM 87113</p>
             </div>
           </div>
 

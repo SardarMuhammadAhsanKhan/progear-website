@@ -34,7 +34,7 @@ export default function ProductCategories() {
           category: 'Combat Sports',
           rating: 4.9,
           image: '/images/focus-pads.jpg',
-          description: 'Designed for precise strikes and quick target drills. Comfortable padding to protect trainer\'s hands. Secure straps for a stable fit during training. Suitable for boxing, MMA, and fitness workouts. Can be customized with your gym or brand logo.',
+          description: "Designed for precise strikes and quick target drills. Comfortable padding to protect trainer's hands. Secure straps for a stable fit during training. Suitable for boxing, MMA, and fitness workouts. Can be customized with your gym or brand logo.",
           badge: 'Best Seller',
         },
         {
@@ -58,7 +58,7 @@ export default function ProductCategories() {
           name: 'PG A12 Black MMA Grappling Gloves',
           category: 'Combat Sports',
           rating: 4.8,
-          image: '/images/heavy-bag-mitts.jpg',
+          image: '/images/products/pg-a12-grappling-gloves.jpg',
           description: 'Open-palm design for grip and control. Comfortable padding for sparring and drills. Secure wrist strap for a snug fit. Ideal for MMA training, grappling, and ground work. Can be customized with your gym or brand logo.',
         },
         {
@@ -75,7 +75,7 @@ export default function ProductCategories() {
           category: 'Combat Sports',
           rating: 4.8,
           image: '/images/focus-pads.jpg',
-          description: 'Designed for precise striking and pad drills. Comfortable padding for trainer\'s hands. Secure straps for a stable grip. Great for boxing, MMA, and fitness training. Can be customized with your gym or brand logo.',
+          description: "Designed for precise striking and pad drills. Comfortable padding for trainer's hands. Secure straps for a stable grip. Great for boxing, MMA, and fitness training. Can be customized with your gym or brand logo.",
         },
         {
           id: 9,
@@ -179,7 +179,7 @@ export default function ProductCategories() {
           name: 'PG A6 Black MMA Fight Shorts',
           category: 'Sports Apparel',
           rating: 4.9,
-          image: '/images/shorts.jpg',
+          image: '/images/products/pg-a6-fight-shorts.jpg',
           description: 'Designed for freedom of movement during training and competition. Comfortable fit with side slits for flexibility. Secure waistband for a snug, distraction-free feel. Ideal for MMA, grappling, and striking workouts. Can be customized with your gym or brand logo.',
           badge: 'Best Seller',
         },
