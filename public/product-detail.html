@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Product Detail - Progear</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body class="bg-black text-white font-sans antialiased">
+    <!-- Header -->
+    <header class="sticky top-0 z-50 bg-black border-b border-yellow-600/20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-20">
+                <a href="index.html" class="flex items-center gap-3 group">
+                    <img src="images/progear-logo.png" alt="Progear Logo" class="h-14 w-auto group-hover:opacity-80 transition-opacity">
+                    <span class="text-2xl font-black text-yellow-500 hidden sm:block tracking-wider">PROGEAR</span>
+                </a>
+
+                <nav class="hidden md:flex items-center gap-8">
+                    <a href="index.html#combat" class="text-white hover:text-yellow-500 transition-colors text-sm font-medium">Combat Sports</a>
+                    <a href="index.html#protective" class="text-white hover:text-yellow-500 transition-colors text-sm font-medium">Protective Gear</a>
+                    <a href="index.html#fitness" class="text-white hover:text-yellow-500 transition-colors text-sm font-medium">Fitness</a>
+                    <a href="index.html#apparel" class="text-white hover:text-yellow-500 transition-colors text-sm font-medium">Apparel</a>
+                    <a href="about.html" class="text-white hover:text-yellow-500 transition-colors text-sm font-medium">About</a>
+                    <a href="contact.html" class="text-white hover:text-yellow-500 transition-colors text-sm font-medium">Contact</a>
+                </nav>
+
+                <a href="contact.html" class="hidden md:block px-4 py-2 text-sm font-medium text-black bg-yellow-600 hover:bg-yellow-700 rounded-lg transition-colors">
+                    Get in Touch
+                </a>
+
+                <button id="menuBtn" class="md:hidden text-white">
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+                    </svg>
+                </button>
+            </div>
+
+            <div id="mobileMenu" class="hidden md:hidden pb-4 border-t border-yellow-600/20">
+                <a href="index.html#combat" class="block px-4 py-2 text-white hover:text-yellow-500 transition-colors">Combat Sports</a>
+                <a href="index.html#protective" class="block px-4 py-2 text-white hover:text-yellow-500 transition-colors">Protective Gear</a>
+                <a href="index.html#fitness" class="block px-4 py-2 text-white hover:text-yellow-500 transition-colors">Fitness</a>
+                <a href="index.html#apparel" class="block px-4 py-2 text-white hover:text-yellow-500 transition-colors">Apparel</a>
+                <a href="about.html" class="block px-4 py-2 text-white hover:text-yellow-500 transition-colors">About</a>
+                <a href="contact.html" class="block px-4 py-2 text-white hover:text-yellow-500 transition-colors">Contact</a>
+                <a href="contact.html" class="block w-full mt-4 px-4 py-2 text-center text-black bg-yellow-600 hover:bg-yellow-700 rounded-lg transition-colors">
+                    Get in Touch
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Product Detail -->
+    <section class="py-12 px-4 bg-black">
+        <div class="max-w-7xl mx-auto">
+            <!-- Back Button -->
+            <a href="index.html" class="inline-flex items-center gap-2 text-yellow-500 hover:text-yellow-400 transition-colors mb-8">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 19l-7-7 7-7"></path>
+                </svg>
+                Back to Products
+            </a>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8 mb-8">
+                <!-- Product Image -->
+                <div class="flex items-center justify-center bg-gray-900 rounded-xl overflow-hidden h-96">
+                    <img id="productImage" src="" alt="Product" class="w-full h-full object-cover">
+                </div>
+
+                <!-- Product Info -->
+                <div class="flex flex-col justify-center">
+                    <span id="productCategory" class="text-yellow-500 font-semibold text-sm uppercase tracking-wider mb-2"></span>
+                    <h1 id="productTitle" class="text-4xl font-black text-white mb-4"></h1>
+                    
+                    <div id="productRating" class="flex items-center gap-2 mb-6">
+                        <div id="stars"></div>
+                        <span id="ratingValue" class="text-gray-400"></span>
+                    </div>
+
+                    <p id="productDescription" class="text-gray-400 mb-6 text-lg"></p>
+
+                    <!-- Specifications -->
+                    <div class="mb-8">
+                        <h3 class="text-xl font-bold text-white mb-4">Key Features</h3>
+                        <ul id="specifications" class="grid grid-cols-2 gap-4"></ul>
+                    </div>
+
+                    <!-- CTA Button -->
+                    <a href="contact.html" class="w-full py-3 px-6 text-center text-black bg-yellow-600 hover:bg-yellow-700 font-bold rounded-lg transition-colors">
+                        Get Price Quote
+                    </a>
+                </div>
+            </div>
+
+            <!-- Related Products -->
+            <div class="mt-16">
+                <h2 class="text-3xl font-black text-white mb-8">Related Products</h2>
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6" id="relatedProducts"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-black border-t border-yellow-600/20 py-12 px-4">
+        <div class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-4 gap-8 mb-8">
+            <div>
+                <h3 class="text-yellow-500 font-bold mb-4">About Progear</h3>
+                <p class="text-gray-400 text-sm">Premium combat sports equipment engineered for champions and designed for peak performance.</p>
+            </div>
+            <div>
+                <h3 class="text-yellow-500 font-bold mb-4">Quick Links</h3>
+                <ul class="text-gray-400 text-sm space-y-2">
+                    <li><a href="index.html" class="hover:text-yellow-500 transition-colors">Home</a></li>
+                    <li><a href="about.html" class="hover:text-yellow-500 transition-colors">About Us</a></li>
+                    <li><a href="contact.html" class="hover:text-yellow-500 transition-colors">Contact</a></li>
+                </ul>
+            </div>
+            <div>
+                <h3 class="text-yellow-500 font-bold mb-4">Categories</h3>
+                <ul class="text-gray-400 text-sm space-y-2">
+                    <li><a href="index.html#combat" class="hover:text-yellow-500 transition-colors">Combat Sports</a></li>
+                    <li><a href="index.html#protective" class="hover:text-yellow-500 transition-colors">Protective Gear</a></li>
+                    <li><a href="index.html#fitness" class="hover:text-yellow-500 transition-colors">Fitness Equipment</a></li>
+                </ul>
+            </div>
+            <div>
+                <h3 class="text-yellow-500 font-bold mb-4">Contact Info</h3>
+                <ul class="text-gray-400 text-sm space-y-2">
+                    <li>Email: info@progear.com</li>
+                    <li>Phone: +1 (555) 123-4567</li>
+                    <li>Address: 123 Sports Ave, NY 10001</li>
+                </ul>
+            </div>
+        </div>
+        <div class="border-t border-yellow-600/20 pt-8 text-center text-gray-400 text-sm">
+            <p>&copy; 2024 Progear. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const productId = parseInt(getUrlParam('id'));
+            const product = allProducts.find(p => p.id === productId);
+
+            if (!product) {
+                document.body.innerHTML = '<div style="display: flex; align-items: center; justify-content: center; height: 100vh; color: white;"><p>Product not found</p></div>';
+                return;
+            }
+
+            // Populate product details
+            document.getElementById('productCategory').textContent = product.category;
+            document.getElementById('productTitle').textContent = product.name;
+            document.getElementById('productImage').src = product.image;
+            document.getElementById('productDescription').textContent = product.fullDescription;
+
+            // Populate rating
+            const starsContainer = document.getElementById('stars');
+            starsContainer.innerHTML = [...Array(5)].map((_, i) => `
+                <span style="color: ${i < Math.floor(product.rating) ? '#fbbf24' : '#4b5563'}; font-size: 1.25rem;">★</span>
+            `).join('');
+            document.getElementById('ratingValue').textContent = `(${product.rating})`;
+
+            // Populate specifications
+            const specsContainer = document.getElementById('specifications');
+            specsContainer.innerHTML = product.specifications.map(spec => `
+                <li class="flex items-center gap-2 text-gray-400">
+                    <span class="text-yellow-500">✓</span>
+                    ${spec}
+                </li>
+            `).join('');
+
+            // Populate related products
+            const relatedContainer = document.getElementById('relatedProducts');
+            const relatedProducts = allProducts.filter(p => p.category === product.category && p.id !== product.id).slice(0, 3);
+            relatedContainer.innerHTML = relatedProducts.map(p => `
+                <div class="product-card" onclick="goToProduct(${p.id})">
+                    ${p.badge ? `<span class="badge">${p.badge}</span>` : ''}
+                    <div class="product-image">
+                        <img src="${p.image}" alt="${p.name}">
+                    </div>
+                    <div class="product-info">
+                        <span class="product-category">${p.category}</span>
+                        <h3 class="product-name">${p.name}</h3>
+                        <p class="product-description">${p.description}</p>
+                        <div class="product-rating">
+                            <div>
+                                ${[...Array(5)].map((_, i) => `
+                                    <span class="star" style="display: inline-block; color: ${i < Math.floor(p.rating) ? '#fbbf24' : '#4b5563'};">★</span>
+                                `).join('')}
+                            </div>
+                            <span style="color: #9ca3af; font-size: 0.875rem;">(${p.rating})</span>
+                        </div>
+                    </div>
+                </div>
+            `).join('');
+
+            // Mobile menu toggle
+            const menuBtn = document.getElementById('menuBtn');
+            const mobileMenu = document.getElementById('mobileMenu');
+            
+            if (menuBtn) {
+                menuBtn.addEventListener('click', () => {
+                    mobileMenu.classList.toggle('hidden');
+                });
+            }
+
+            // Close mobile menu on link click
+            const mobileLinks = mobileMenu ? mobileMenu.querySelectorAll('a') : [];
+            mobileLinks.forEach(link => {
+                link.addEventListener('click', () => {
+                    mobileMenu.classList.add('hidden');
+                });
+            });
+        });
+    </script>
+</body>
+</html>

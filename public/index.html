@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Professional combat sports gear, protective equipment, fitness equipment and apparel for athletes">
+  <title>Progear - Premium Combat Sports Equipment</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Header -->
+  <header class="sticky top-0 z-50 bg-black border-b border-yellow-600/20">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-4">
+      <div class="flex justify-between items-center">
+        <!-- Logo -->
+        <a href="index.html" class="flex items-center gap-3 group">
+          <img src="images/progear-logo.png" alt="Progear Logo" class="h-12 w-auto group-hover:opacity-80 transition-opacity">
+          <span class="text-2xl font-black text-yellow-500 hidden sm:block tracking-wider">PROGEAR</span>
+        </a>
+
+        <!-- Desktop Navigation -->
+        <nav class="hidden md:flex items-center gap-8">
+          <a href="index.html#combat" class="text-white/80 hover:text-yellow-500 transition-colors text-sm font-medium">Combat Sports</a>
+          <a href="index.html#protective" class="text-white/80 hover:text-yellow-500 transition-colors text-sm font-medium">Protective Gear</a>
+          <a href="index.html#fitness" class="text-white/80 hover:text-yellow-500 transition-colors text-sm font-medium">Fitness</a>
+          <a href="index.html#apparel" class="text-white/80 hover:text-yellow-500 transition-colors text-sm font-medium">Apparel</a>
+          <a href="about.html" class="text-white/80 hover:text-yellow-500 transition-colors text-sm font-medium">About</a>
+          <a href="contact.html" class="px-4 py-2 text-sm font-medium text-black bg-yellow-600 hover:bg-yellow-700 rounded-lg transition-colors">Get in Touch</a>
+        </nav>
+
+        <!-- Mobile Menu Button -->
+        <button class="md:hidden text-white" id="menuBtn" onclick="toggleMenu()">
+          <svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M3 6h18M3 12h18M3 18h18"></path>
+          </svg>
+        </button>
+      </div>
+
+      <!-- Mobile Menu -->
+      <nav class="md:hidden hidden mt-4 pb-4" id="mobileMenu">
+        <a href="index.html#combat" class="block py-2 text-white/80 hover:text-yellow-500 transition-colors text-sm font-medium">Combat Sports</a>
+        <a href="index.html#protective" class="block py-2 text-white/80 hover:text-yellow-500 transition-colors text-sm font-medium">Protective Gear</a>
+        <a href="index.html#fitness" class="block py-2 text-white/80 hover:text-yellow-500 transition-colors text-sm font-medium">Fitness</a>
+        <a href="index.html#apparel" class="block py-2 text-white/80 hover:text-yellow-500 transition-colors text-sm font-medium">Apparel</a>
+        <a href="about.html" class="block py-2 text-white/80 hover:text-yellow-500 transition-colors text-sm font-medium">About</a>
+        <a href="contact.html" class="block mt-4 px-4 py-2 text-sm font-medium text-black bg-yellow-600 hover:bg-yellow-700 rounded-lg transition-colors text-center">Get in Touch</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="relative w-full bg-gradient-to-b from-gray-950 via-black to-black overflow-hidden py-20 md:py-32">
+    <!-- Decorative background elements -->
+    <div class="absolute inset-0 overflow-hidden">
+      <div class="absolute top-0 left-1/4 w-96 h-96 bg-yellow-600/5 rounded-full blur-3xl animate-pulse"></div>
+      <div class="absolute bottom-0 right-1/4 w-96 h-96 bg-yellow-600/5 rounded-full blur-3xl animate-pulse" style="animation-delay: 1000ms;"></div>
+    </div>
+
+    <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col items-center justify-center text-center">
+      <h1 class="text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-black text-white mb-6">
+        Premium Combat Sports <span class="gradient-text">Gear & Equipment</span>
+      </h1>
+
+      <p class="text-lg sm:text-xl text-white/70 max-w-2xl mb-8">
+        Professional-grade equipment designed for fighters, athletes, and fitness enthusiasts. Unleash your potential with Progear.
+      </p>
+
+      <div class="flex flex-col sm:flex-row gap-4 justify-center mb-16">
+        <a href="index.html#combat" class="px-8 py-4 bg-yellow-600 hover:bg-yellow-700 text-black font-bold rounded-lg transition-all duration-200 hover:shadow-lg hover:shadow-yellow-600/50 text-center">
+          Shop All Products
+        </a>
+        <a href="index.html#combat" class="px-8 py-4 border-2 border-yellow-600 text-yellow-500 hover:bg-yellow-600/10 font-bold rounded-lg transition-all duration-200 text-center">
+          View Categories
+        </a>
+      </div>
+
+      <!-- Featured Collection -->
+      <div class="w-full">
+        <p class="text-sm font-semibold text-yellow-500 mb-6 tracking-widest">FEATURED COLLECTION</p>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+          <!-- Product 1 -->
+          <a href="product-detail.html?id=1" class="group relative bg-gradient-to-b from-gray-900 to-black rounded-2xl overflow-hidden border border-yellow-600/20 hover:border-yellow-600/60 transition-all duration-300 hover:shadow-2xl hover:shadow-yellow-600/20 block cursor-pointer">
+            <div class="relative h-64 bg-gradient-to-b from-gray-800 to-black flex items-center justify-center overflow-hidden">
+              <img src="images/boxing-gloves.jpg" alt="Cortex Elite Boxing Gloves" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-300">
+            </div>
+            <div class="p-6">
+              <h3 class="text-xl font-bold text-white mb-2">Cortex Elite Boxing Gloves</h3>
+              <p class="text-white/60 text-sm">Professional combat sports gloves</p>
+            </div>
+          </a>
+
+          <!-- Product 2 -->
+          <a href="product-detail.html?id=7" class="group relative bg-gradient-to-b from-gray-900 to-black rounded-2xl overflow-hidden border border-yellow-600/20 hover:border-yellow-600/60 transition-all duration-300 hover:shadow-2xl hover:shadow-yellow-600/20 block cursor-pointer">
+            <div class="relative h-64 bg-gradient-to-b from-gray-800 to-black flex items-center justify-center overflow-hidden">
+              <img src="images/shin-guards.jpg" alt="Vortex Pro Shin Guards" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-300">
+            </div>
+            <div class="p-6">
+              <h3 class="text-xl font-bold text-white mb-2">Vortex Pro Shin Guards</h3>
+              <p class="text-white/60 text-sm">Professional protective leg gear</p>
+            </div>
+          </a>
+
+          <!-- Product 3 -->
+          <a href="product-detail.html?id=13" class="group relative bg-gradient-to-b from-gray-900 to-black rounded-2xl overflow-hidden border border-yellow-600/20 hover:border-yellow-600/60 transition-all duration-300 hover:shadow-2xl hover:shadow-yellow-600/20 block cursor-pointer">
+            <div class="relative h-64 bg-gradient-to-b from-gray-800 to-black flex items-center justify-center overflow-hidden">
+              <img src="images/focus-pads.jpg" alt="ImpactMaster MMA Kicking Pad" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-300">
+            </div>
+            <div class="p-6">
+              <h3 class="text-xl font-bold text-white mb-2">ImpactMaster MMA Kicking Pad</h3>
+              <p class="text-white/60 text-sm">Impact training mitts for maximum protection</p>
+            </div>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Combat Sports Section -->
+  <section id="combat" class="bg-black py-16 md:py-24 border-t border-yellow-600/10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="mb-12">
+        <h2 class="text-3xl md:text-4xl font-black text-white mb-4">Combat Sports Gear</h2>
+        <p class="text-white/60 text-lg">Professional boxing and MMA equipment for serious fighters</p>
+      </div>
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8" id="combatProducts"></div>
+    </div>
+  </section>
+
+  <!-- Protective Gear Section -->
+  <section id="protective" class="bg-gradient-to-b from-black to-gray-950 py-16 md:py-24 border-t border-yellow-600/10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="mb-12">
+        <h2 class="text-3xl md:text-4xl font-black text-white mb-4">Protective Gear</h2>
+        <p class="text-white/60 text-lg">Complete protection for training and competition</p>
+      </div>
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8" id="protectiveProducts"></div>
+    </div>
+  </section>
+
+  <!-- Apparel Section -->
+  <section id="apparel" class="bg-black py-16 md:py-24 border-t border-yellow-600/10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="mb-12">
+        <h2 class="text-3xl md:text-4xl font-black text-white mb-4">Sports Apparel</h2>
+        <p class="text-white/60 text-lg">Comfortable and durable training clothing</p>
+      </div>
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8" id="apparelProducts"></div>
+    </div>
+  </section>
+
+  <!-- Fitness Section -->
+  <section id="fitness" class="bg-gradient-to-b from-black to-gray-950 py-16 md:py-24 border-t border-yellow-600/10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="mb-12">
+        <h2 class="text-3xl md:text-4xl font-black text-white mb-4">Fitness Equipment</h2>
+        <p class="text-white/60 text-lg">Training tools for peak performance</p>
+      </div>
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8" id="fitnessProducts"></div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-black border-t border-yellow-600/20 py-12 md:py-16">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 md:grid-cols-4 gap-8 mb-8">
+        <div>
+          <h3 class="text-white font-black text-lg mb-4">Progear</h3>
+          <p class="text-white/60 text-sm">Premium combat sports equipment for professionals and enthusiasts.</p>
+        </div>
+        <div>
+          <h4 class="text-white font-semibold mb-4">Quick Links</h4>
+          <ul class="space-y-2">
+            <li><a href="index.html" class="text-white/60 hover:text-yellow-500 transition-colors text-sm">Home</a></li>
+            <li><a href="about.html" class="text-white/60 hover:text-yellow-500 transition-colors text-sm">About</a></li>
+            <li><a href="contact.html" class="text-white/60 hover:text-yellow-500 transition-colors text-sm">Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="text-white font-semibold mb-4">Products</h4>
+          <ul class="space-y-2">
+            <li><a href="index.html#combat" class="text-white/60 hover:text-yellow-500 transition-colors text-sm">Combat Sports</a></li>
+            <li><a href="index.html#protective" class="text-white/60 hover:text-yellow-500 transition-colors text-sm">Protective Gear</a></li>
+            <li><a href="index.html#apparel" class="text-white/60 hover:text-yellow-500 transition-colors text-sm">Apparel</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="text-white font-semibold mb-4">Get in Touch</h4>
+          <ul class="space-y-2">
+            <li><a href="tel:+1234567890" class="text-white/60 hover:text-yellow-500 transition-colors text-sm">+1 (234) 567-890</a></li>
+            <li><a href="mailto:info@progear.com" class="text-white/60 hover:text-yellow-500 transition-colors text-sm">info@progear.com</a></li>
+            <li><p class="text-white/60 text-sm">123 Sports Street, Athletic City, AC 12345</p></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="border-t border-yellow-600/10 pt-8">
+        <p class="text-white/60 text-sm text-center">© 2026 Progear. All rights reserved. | Premium Combat Sports Equipment</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+  <script>
+    function toggleMenu() {
+      const menu = document.getElementById('mobileMenu');
+      menu.classList.toggle('hidden');
+    }
+  </script>
+</body>
+</html>
