@@ -1,16 +1,16 @@
 'use client'
 
-import { Star, ShoppingCart } from 'lucide-react'
 import ProductCard from './product-card'
 
 interface Product {
   id: number
   name: string
   category: string
-  price: number
+  price?: number
   rating: number
   image: string
   description: string
+  material?: string
   badge?: string
 }
 

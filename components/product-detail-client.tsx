@@ -10,6 +10,7 @@ interface Product {
   category: string
   rating: number
   image: string
+  fallbackImage: string
   description: string
   badge?: string
   fullDetails: string
@@ -55,8 +56,9 @@ export default function ProductDetailClient({ product }: ProductDetailClientProp
           {/* Product Image */}
           <div className="flex items-center justify-center bg-gradient-to-b from-gray-900 to-black rounded-xl border border-yellow-600/20 p-8 min-h-96">
             <img
-              src={product.image || '/placeholder.svg'}
+              src={product.image}
               alt={product.name}
+              onError={(event) => { event.currentTarget.src = product.fallbackImage }}
               className="w-full h-full object-contain max-h-96"
             />
           </div>

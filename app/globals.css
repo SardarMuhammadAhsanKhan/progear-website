@@ -3,8 +3,54 @@
 @tailwind utilities;
 
 body {
+  background: #11110f;
+  color: #f4f0e8;
   font-family: Arial, Helvetica, sans-serif;
 }
+
+:root { color-scheme: dark; }
+* { border-color: rgba(200, 169, 107, 0.2); }
+.display-title { letter-spacing: -0.055em; font-weight: 600; }
+.section-title { font-size: clamp(2.25rem, 5vw, 4rem); line-height: .98; letter-spacing: -.045em; font-weight: 600; }
+.eyebrow { color: #c8a96b; font-size: .7rem; letter-spacing: .25em; text-transform: uppercase; }
+.button-gold { background: #c8a96b; color: #11110f; font-size: .72rem; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; transition: background .2s, transform .2s; }
+.button-gold:hover { background: #e0c58a; transform: translateY(-1px); }
+.button-outline { border: 1px solid rgba(200, 169, 107, .55); color: #c8a96b; padding: 1rem 2rem; font-size: .72rem; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; transition: background .2s, color .2s; }
+.button-outline:hover { background: #c8a96b; color: #11110f; }
+.video-frame { aspect-ratio: 16 / 10; overflow: hidden; background: #0b0b0a; }
+::selection { background: #c8a96b; color: #11110f; }
+
+html { scroll-behavior: smooth; }
+body { overflow-x: hidden; }
+a, button { cursor: none; }
+.reveal-up { animation: reveal-up .8s cubic-bezier(.2,.8,.2,1) both; }
+.headline-transition { animation: headline-transition 1.05s cubic-bezier(.22,.61,.36,1) both; }
+@keyframes headline-transition { from { opacity: 0; filter: blur(2px); transform: translateY(4px); } to { opacity: 1; filter: blur(0); transform: translateY(0); } }
+.page-enter { animation: reveal-up .75s cubic-bezier(.2,.8,.2,1) both; }
+.product-reveal { animation: reveal-up .7s cubic-bezier(.2,.8,.2,1) both; }
+.product-reveal:nth-child(2) { animation-delay: .08s; }
+.product-reveal:nth-child(3) { animation-delay: .16s; }
+.product-reveal:nth-child(4) { animation-delay: .24s; }
+.product-reveal:nth-child(5) { animation-delay: .32s; }
+.product-reveal:nth-child(6) { animation-delay: .4s; }
+.process-card { transition: transform .35s ease, border-color .35s ease, box-shadow .35s ease; }
+.process-card:hover { transform: translateY(-6px); border-color: rgba(200,169,107,.65); box-shadow: 0 20px 50px rgba(0,0,0,.28); }
+.nav-link { position: relative; }
+.nav-link::after { content: ''; position: absolute; left: 0; right: 100%; bottom: -.55rem; height: 1px; background: #c8a96b; transition: right .3s ease; }
+.nav-link:hover::after { right: 0; }
+.reveal-up-delay { animation: reveal-up .8s .14s cubic-bezier(.2,.8,.2,1) both; }
+.reveal-up-delay-2 { animation: reveal-up .8s .28s cubic-bezier(.2,.8,.2,1) both; }
+.float-slow { animation: float-slow 7s ease-in-out infinite; }
+.line-draw { position: relative; }
+.line-draw::after { content: ''; position: absolute; left: 0; bottom: -.45rem; width: 3rem; height: 1px; background: #c8a96b; transform-origin: left; animation: line-draw 1s .45s ease both; }
+.combat-cursor { position: fixed; z-index: 100; top: -10px; left: -8px; width: 34px; height: 34px; pointer-events: none; transition: transform .06s linear; filter: drop-shadow(0 3px 4px rgba(0,0,0,.45)); }
+.combat-cursor__emoji { display: block; font-size: 28px; line-height: 1; transform: rotate(-18deg); transform-origin: 50% 70%; animation: glove-pulse 1.8s ease-in-out infinite; }
+@keyframes glove-pulse { 0%, 100% { transform: rotate(-18deg) scale(1); } 50% { transform: rotate(-14deg) scale(1.08); } }
+@media (hover: none), (pointer: coarse) { .combat-cursor { display: none; } a, button { cursor: pointer; } }
+@media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation-duration: .01ms !important; animation-iteration-count: 1 !important; scroll-behavior: auto !important; transition-duration: .01ms !important; } }
+@keyframes reveal-up { from { opacity: 0; transform: translateY(22px); } to { opacity: 1; transform: translateY(0); } }
+@keyframes float-slow { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-10px); } }
+@keyframes line-draw { from { transform: scaleX(0); } to { transform: scaleX(1); } }
 
 @layer utilities {
   .text-balance {
